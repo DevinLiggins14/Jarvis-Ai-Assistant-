@@ -1,79 +1,82 @@
-<svg width="800" height="450" xmlns="http://www.w3.org/2000/svg" style="background-color:#0d1117; font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;">
+<svg width="850" height="500" xmlns="http://www.w3.org/2000/svg" style="background-color:#0d1117; font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;">
 
+  <!-- DEFS: Arrowheads for different colors -->
   <defs>
-    <!-- Arrowhead Marker -->
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5"
-        markerWidth="6" markerHeight="6"
-        orient="auto-start-reverse">
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#888" />
     </marker>
-    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 0 L 10 5 L 0 10 z" fill="#238636" />
-    </marker>
     <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 0 L 10 5 L 0 10 z" fill="#58a6ff" />
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#58a6ff" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#238636" />
     </marker>
   </defs>
 
+  <!-- STYLES: Centralized styling for consistency -->
   <style>
     .box { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 8; }
-    .title-text { font-size: 24px; fill: #58a6ff; font-weight: 600; text-anchor: middle; }
-    .box-text { font-size: 14px; fill: #c9d1d9; font-weight: 600; text-anchor: middle; }
-    .box-subtext { font-size: 11px; fill: #8b949e; text-anchor: middle; }
+    .title-text { font-size: 26px; fill: #58a6ff; font-weight: 600; text-anchor: middle; }
+    .box-title { font-size: 16px; fill: #c9d1d9; font-weight: 600; text-anchor: middle; }
+    .box-subtitle { font-size: 12px; fill: #8b949e; text-anchor: middle; }
+    .module-text { font-size: 14px; fill: #c9d1d9; text-anchor: middle; }
     .arrow-label { font-size: 12px; fill: #8b949e; text-anchor: middle; }
-    .line { stroke: #888; stroke-width: 2; marker-end: url(#arrow); }
-    .line-green { stroke: #238636; stroke-width: 2; marker-end: url(#arrow-green); }
+    
+    .line-grey { stroke: #888; stroke-width: 2; marker-end: url(#arrow-grey); }
     .line-blue { stroke: #58a6ff; stroke-width: 2; marker-end: url(#arrow-blue); }
+    .line-green { stroke: #238636; stroke-width: 2; marker-end: url(#arrow-green); }
+    .line-internal { stroke: #484f58; stroke-width: 1.5; marker-end: url(#arrow-grey); }
+    .separator { stroke: #30363d; stroke-width: 1; }
   </style>
 
-  <!-- Title -->
-  <text x="400" y="40" class="title-text">J.A.R.V.I.S. Architecture &amp; Data Flow</text>
+  <!-- Main Title -->
+  <text x="425" y="45" class="title-text">J.A.R.V.I.S. Architecture &amp; Data Flow</text>
 
-  <!-- Nodes -->
-  <rect x="50" y="180" width="140" height="90" class="box" />
-  <text x="120" y="215" class="box-text">1. User</text>
-  <text x="120" y="235" class="box-subtext">(Voice or Text)</text>
+  <!-- BOXES (Nodes) -->
 
-  <rect x="300" y="100" width="200" height="250" class="box" />
-  <text x="400" y="130" class="box-text">2. J.A.R.V.I.S. Core</text>
-  <text x="400" y="150" class="box-subtext">(Python Script)</text>
-  <rect x="320" y="170" width="160" height="40" class="box" style="fill:#0d1117;" />
-  <text x="400" y="195" class="box-text" style="font-size:12px;">Vosk (Wake Word/STT)</text>
-  <rect x="320" y="220" width="160" height="40" class="box" style="fill:#0d1117;" />
-  <text x="400" y="245" class="box-text" style="font-size:12px;">AI Logic (Gemini)</text>
-  <rect x="320" y="270" width="160" height="40" class="box" style="fill:#0d1117;" />
-  <text x="400" y="295" class="box-text" style="font-size:12px;">TTS Engine (ElevenLabs)</text>
+  <!-- 1. User -->
+  <rect x="50" y="220" width="150" height="60" class="box" />
+  <text x="125" y="245" class="box-title">1. User</text>
+  <text x="125" y="265" class="box-subtitle">(Voice or Text)</text>
+
+  <!-- 2. J.A.R.V.I.S. Core -->
+  <rect x="300" y="100" width="250" height="300" class="box" />
+  <text x="425" y="130" class="box-title">2. J.A.R.V.I.S. Core</text>
+  <text x="425" y="150" class="box-subtitle">(Python Application)</text>
+  <line x1="320" y1="165" x2="530" y2="165" class="separator" />
+
+  <!-- Core Modules (Internal Flow) -->
+  <text x="425" y="200" class="module-text">Vosk Engine</text>
+  <text x="425" y="220" class="box-subtitle">(Wake Word & STT)</text>
+  <path d="M 425 235 L 425 255" class="line-internal" />
+  <text x="425" y="280" class="module-text">Google Gemini API</text>
+  <text x="425" y="300" class="box-subtitle">(AI Logic & Reasoning)</text>
+  <path d="M 425 315 L 425 335" class="line-internal" />
+  <text x="425" y="360" class="module-text">Output Handler</text>
+  <text x="425" y="380" class="box-subtitle">(ElevenLabs & Telegram)</text>
+
+  <!-- 3. Output Voice -->
+  <rect x="650" y="140" width="150" height="60" class="box" />
+  <text x="725" y="165" class="box-title">3. Output: Voice</text>
+  <text x="725" y="185" class="box-subtitle">(via Speakers)</text>
+
+  <!-- 4. Output Text -->
+  <rect x="650" y="300" width="150" height="60" class="box" />
+  <text x="725" y="325" class="box-title">4. Output: Text</text>
+  <text x="725" y="345" class="box-subtitle">(via Telegram)</text>
+
+  <!-- ARROWS (Data Paths) -->
+
+  <!-- User -> Core -->
+  <path d="M 200 250 L 300 250" class="line-grey" />
+  <text x="250" y="240" class="arrow-label">User Input</text>
+
+  <!-- Core -> Voice Output -->
+  <path d="M 550 170 L 650 170" class="line-blue" />
+  <text x="600" y="160" class="arrow-label">Audio Stream</text>
+
+  <!-- Core -> Text Output -->
+  <path d="M 550 330 L 650 330" class="line-green" />
+  <text x="600" y="320" class="arrow-label">Text Message</text>
   
-  <rect x="610" y="100" width="140" height="60" class="box" />
-  <text x="680" y="135" class="box-text">3. Output: Voice</text>
-  <text x="680" y="150" class="box-subtext">(Speaker)</text>
-
-  <rect x="610" y="290" width="140" height="60" class="box" />
-  <text x="680" y="325" class="box-text">4. Output: Text</text>
-  <text x="680" y="340" class="box-subtext">(Telegram)</text>
-
-
-  <!-- Arrows -->
-  <!-- User to Core -->
-  <path d="M 190 225 L 300 225" class="line" />
-  <text x="245" y="215" class="arrow-label">Input</text>
-
-  <!-- Core to Gemini -->
-  <path d="M 400 220 L 400 160" class="line" style="marker-end: none;"/>
-  <path d="M 400 170 L 400 160 L 550 160 L 550 245 L 400 245" class="line" />
-  <text x="485" y="150" class="arrow-label">"What time is it?"</text>
-  <text x="485" y="260" class="arrow-label">"The time is..."</text>
-
-  <!-- Core to ElevenLabs -->
-  <path d="M 500 245 L 570 245 L 570 135 L 500 135" class="line-blue" />
-  <text x="535" y="125" class="arrow-label">Text Response</text>
-
-  <!-- ElevenLabs to Speaker -->
-  <path d="M 570 135 L 610 135" class="line-blue" />
-  <text x="590" y="120" class="arrow-label">Audio Stream</text>
-
-  <!-- Core to Telegram -->
-  <path d="M 500 320 L 610 320" class="line-green" />
-  <text x="555" y="310" class="arrow-label">Text Response</text>
-
 </svg>
