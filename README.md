@@ -136,6 +136,11 @@ python jarvis.py
 ```
 The script will initialize, and you will see a message indicating that J.A.R.V.I.S. is listening. Say the wake word "Jarvis" followed by your command in the flask UI. For telegram the text and voice messages are ready as soon as the script has started.
 
+![photo_2025-08-23_17-07-15](https://github.com/user-attachments/assets/51fb1473-195d-466d-a59a-e869679a5ae0)
+
+<img width="389" height="980" alt="image" src="https://github.com/user-attachments/assets/d47f4ebd-30b6-4e69-96bb-1a7f8d5aaea2" />
+
+
 ### 8.  Extending J.A.R.V.I.S. with custom commands 
 To add a new custom command, you can edit the main loop in jarvis.py. Here is a simple example of how to add a command to tell you a joke:
 
