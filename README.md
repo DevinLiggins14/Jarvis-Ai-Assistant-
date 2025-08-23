@@ -43,7 +43,7 @@ The assistant operates in a continuous loop, bringing together several key techn
 This diagram illustrates the flow of information through the J.A.R.V.I.S. system from user input to audio output.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/35534125-983f-4e6f-963d-423521b4a395" alt="J.A.R.V.I.S. Architecture Diagram"/>
+   <img src="./assets/jarvis-architecture.svg" alt="J.A.R.V.I.S. Architecture & Data Flow Diagram"/>
 </p>
 
 ---
