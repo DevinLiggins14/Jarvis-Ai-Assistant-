@@ -1,0 +1,14 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# API Keys 
+config.py
+
+# IDE specific
+.vscode/
+.idea/
