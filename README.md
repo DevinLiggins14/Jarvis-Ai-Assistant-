@@ -38,7 +38,7 @@ The assistant operates in a continuous loop, bringing together several key techn
 
 ---
 
-## 🔧 System Architecture
+##  System Architecture
 
 This diagram illustrates the flow of information through the J.A.R.V.I.S. system from user input to audio output.
 
@@ -60,7 +60,7 @@ This diagram illustrates the flow of information through the J.A.R.V.I.S. system
 
 ---
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 Follow these steps to get your own J.A.R.V.I.S. instance running.
 
