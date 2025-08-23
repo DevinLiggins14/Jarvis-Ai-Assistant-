@@ -22,7 +22,7 @@
 
 **J.A.R.V.I.S.** is a modular and powerful personal voice assistant built in **Python**, inspired by the iconic AI from Iron Man. It listens for a wake word, transcribes your speech to text, uses a powerful Large Language Model for intelligent responses, and speaks back with a high-quality, realistic voice.
 
-> 💡 This project integrates best-in-class open-source and API-driven tools to create a conversational AI that is both highly functional and easy to customize.
+> 💡 This project integrates open-source and API-driven tools to create a conversational AI with Telegram integration that is both highly functional and easy to customize. 
 
 ---
 
